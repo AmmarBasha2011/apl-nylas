@@ -3,7 +3,7 @@
  "package": "nylas",
  "version": "1.0.0",
  "title": "مكتبة nylas للغة APL",
- "description": "مكتبة nylas للغة APL. كلمات عربية للغة APL تلف حزمة nylas.",
+ "description": "إدارة البريد والتقويم عبر Nylas بأسماء عربية: الموارد والمرفقات والحسابات.",
  "entry": "nylas_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
